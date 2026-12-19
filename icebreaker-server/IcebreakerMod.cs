@@ -37,19 +37,19 @@ public record ModMetadata : IModMetadata
     {
         // blowtorch item registration (custom parent + item clone) goes through
         // WTT CommonLib — already a hard dependency of the icebreaker modpack
-        { "com.wtt.commonlib", new SemanticVersioning.Range("~3.0.6") },
+        { "com.wtt.commonlib", new SemanticVersioning.Range("^3.0.6") },
         // HARD since 0.2.4: the kordbreach set supplies the C-3 keycard AND the
         // black division dogtags — the tags are the currency for the ragman/skier
         // dogtag barters, so without this the barters are unbuyable and BD
         // bodies drop nothing. 1.1.4 is the release the tags shipped in.
-        { "com.wtt.contentbackport", new SemanticVersioning.Range("~2.0.1") },
-        { "com.morebotsapi.tacticaltoaster", new SemanticVersioning.Range("~2.1.1") },
-        { "com.blackdiv.tacticaltoaster", new SemanticVersioning.Range("~1.3.1") },
+        { "com.wtt.contentbackport", new SemanticVersioning.Range("^2.0.1") },
+        { "com.morebotsapi.tacticaltoaster", new SemanticVersioning.Range("^2.1.1") },
+        { "com.blackdiv.tacticaltoaster", new SemanticVersioning.Range("^1.3.1") },
         // any 2.x — csgas adds grenades in minor releases
         { "com.manimal.csgas", new SemanticVersioning.Range(">=2.0.0 <3.0.0") },
         // Boreas Part 6 counts kills in the retail q14_10_kill_ice zone, which only
         // exists on the backported Interchange map
-        { "com.manimal.interchange", new SemanticVersioning.Range("~1.0.0") }
+        { "com.manimal.interchange", new SemanticVersioning.Range("^1.0.0") }
     };
     public string? Url { get; init; } = BuildInfo.SourceUrl;
     public bool HasPrepatcher { get; init; } = false;
